@@ -1,0 +1,34 @@
+# Données : seul le jeu fictif est versionné
+data/*
+!data/generate_sample.py
+!data/sample_churn.csv
+*.xlsx
+*.parquet
+
+# Power BI (embarque les données)
+*.pbix
+*.pbit
+
+# Secrets
+.env
+*.env
+!.env.example
+
+# Sorties générées
+output/
+models/
+reports/
+
+# Python et notebooks
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Système et éditeurs
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
