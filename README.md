@@ -45,6 +45,8 @@ flowchart LR
 
 ## Résultats (jeu IBM, jeu de test de 1 409 clients)
 
+> **Résultat obtenu pendant le stage.** Sur les données réelles de Tunisie Telecom (non publiées pour des raisons de confidentialité), le modèle retenu atteignait un **Recall de 84 %**. Les chiffres ci-dessous proviennent du jeu public IBM, sur lequel la même démarche a été reproduite pour pouvoir être partagée.
+
 | Modèle | ROC-AUC (CV 5 plis) | ROC-AUC (test) | Recall @ 0,5 | Recall @ seuil choisi | Précision @ seuil choisi |
 |---|---|---|---|---|---|
 | Régression logistique | 0,846 | 0,842 | 56,7 % | **79,4 %** | 50,8 % |
